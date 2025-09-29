@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: hsl(0, 0%, 95%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 100vh;
+}
+header{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: hsla(210, 6%, 44%, 0.767);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    font-weight: 100px;
+    margin-top: 24px;
+    margin-bottom: 10px;
+}
+.strong1{
+    color: hsl(234, 12%, 34%);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 28px;
+    font-weight: 400px;
+    margin-bottom: 10px;
+}
+.para1{
+    width: 29%;
+    height: auto;
+    text-align: center;
+    color: hsl(234, 12%, 34%);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    font-weight: 900px;
+    margin-bottom: 10px;
+}
+.Supervisor{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 20%;
+    height: 200px;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 100%);
+    border-color: hsl(180, 62%, 55%);
+    border-top-width: 3px;
+    border-top-style: solid;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px 1px hsla(234, 12%, 34%, 0.5);
+}
+.Team-builder{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 100%;
+    height: 200px;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 100%);
+    border-color: hsl(0, 78%, 62%);
+    border-top-width: 3px;
+    border-top-style: solid;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px 1px hsl(234, 12%, 34%, 0.5);
+    margin-bottom: 20px;
+}
+.Karma{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 100%;
+    height: 200px;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 100%);
+    border-color: hsl(34, 97%, 64%);
+    border-top-width: 3px;
+    border-top-style: solid;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px 1px hsl(234, 12%, 34%, 0.5);
+}
+.Calculator{
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    width: 20%;
+    height: 200px;
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(0, 0%, 100%);
+    border-color: hsl(212, 86%, 64%);
+    border-top-width: 3px;
+    border-top-style: solid;
+    border-radius: 5px;
+    box-shadow: 0 4px 10px 1px hsl(234, 12%, 34%, 0.5);
+
+}
+.combine{
+    width: 20%;
+    height: 20%;
+    margin-left: 2%;
+    margin-right: 2%;
+
+}
+.strong2{
+    color: hsl(234, 12%, 34%);
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    overflow: hidden;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    font-weight: 540;
+}
+.para2{
+    color: hsl(212, 6%, 44%);
+    width: 90%;
+    height: auto;
+    margin-left: 20px;
+    margin-bottom: 50px;
+    overflow: hidden;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 13px;
+    font-weight: 540;
+}
+.content{
+    width: 90%;
+    height: auto;
+    display: flex;
+    justify-content: right;
+}
+.img{
+    width: 18%;
+}
+
+@media screen and (max-width: 900px){
+    body{
+        background-color: hsl(0, 0%, 95%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        min-width: 50vh;
+    }
+    header{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    main{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .combine{
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .para1{
+        width: 45%;
+        font-size: 16px;
+    }
+    .Supervisor, .Calculator{
+        width: 300px;
+        height: auto;
+        margin-bottom: 20px;
+    }
+    .Team-builder, .Karma{
+        width: 300px;
+        height: auto;
+        margin-bottom: 20px;
+    }  
+}
